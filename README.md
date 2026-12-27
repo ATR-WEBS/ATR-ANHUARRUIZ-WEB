@@ -1,8 +1,62 @@
-# Anhuar Ruiz
+<div align="center">
 
-Portafolio de Anhuar Ruiz: plugins de Minecraft, desarrollo web y otros proyectos.
+<a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/"><img src="readme/encabezado.webp" alt="AnhuarRuiz, desarrollador de ideas y proyectos" width="100%"></a>
 
-**[Ver la web](https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/)**
+<br>
 
-> Este repositorio guarda la web ya publicada. Se genera solo con cada cambio, así que
-> lo que se edite aquí a mano se pierde en la siguiente publicación.
+### Un proyecto a la vez, a pantalla completa
+
+Plugins de Minecraft, desarrollo web y alguna que otra herramienta.
+
+<a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/"><img src="readme/boton-web.png" alt="Visitar la web" height="58"></a>
+
+</div>
+
+<br>
+
+## Qué es
+
+El portafolio de **Anhuar Ruiz**. Sin cuadrículas ni tarjetas: cada proyecto ocupa la
+pantalla entera, con su foto completa y su nombre en grande. Se pasa de uno a otro con la
+rueda, las flechas o el dedo, y al abrirlo la foto crece hasta su propia página.
+
+<div align="center">
+<img src="readme/web-mortiz.jpg" alt="La portada, con el proyecto Mortiz Gothic Homemaking" width="49%">
+<img src="readme/web-sealy.jpg" alt="La portada, con el proyecto Sealy World" width="49%">
+</div>
+
+<br>
+
+## Los proyectos
+
+<table>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/mortiz-gothic-homemaking/">Mortiz Gothic Homemaking</a></b></td><td>Catálogo web de una marca de decoración gótica para el hogar.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/sealy-world/">Sealy World</a></b></td><td>Sitio web del servidor de Minecraft, con tienda y perfiles.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/sizechange/">SizeChange</a></b></td><td>Plugin para cambiar el tamaño de los jugadores, sin mods.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/wgplayercount/">WGPlayerCount</a></b></td><td>Cuenta los jugadores que hay en cada región de WorldGuard.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/atrcentertask/">ATRCenterTask</a></b></td><td>Centra los iconos de la barra de tareas de Windows 10.</td></tr>
+</table>
+
+## Cómo está hecha
+
+- **Ligera:** páginas ya construidas con [Astro](https://astro.build); la portada pesa unos 200 KB.
+- **Dibujada por código:** el logotipo se traza al abrir, y los proyectos sin fotos tienen su propio dibujo animado.
+- **Proporcional:** todo se mide según la ventana, así que se ve igual en cualquier resolución.
+- **Para todos:** funciona en celular y en computadora, con teclado y con las animaciones reducidas.
+
+<br>
+
+<div align="center">
+
+## Hablemos
+
+<a href="https://github.com/AnhuarRuiz"><img src="readme/boton-github.png" alt="GitHub" height="50"></a>
+<a href="https://discord.com/users/914482138265583666"><img src="readme/boton-discord.png" alt="Discord" height="50"></a>
+<a href="https://x.com/AnhuarRuiiz"><img src="readme/boton-twitter.png" alt="Twitter" height="50"></a>
+<a href="mailto:atr.async@gmail.com"><img src="readme/boton-correo.png" alt="Correo" height="50"></a>
+
+<br><br>
+
+<sub><b>AnhuarRuiz</b> · Desarrollador de ideas y proyectos<br>Las fotografías y marcas de cada proyecto pertenecen a sus dueños.</sub>
+
+</div>
