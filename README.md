@@ -6,7 +6,7 @@
 
 ### Un proyecto a la vez, a pantalla completa
 
-Plugins de Minecraft, desarrollo web y alguna que otra herramienta.
+Páginas web y aplicaciones.
 
 <a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/"><img src="readme/boton-web.png" alt="Visitar la web" height="58"></a>
 
@@ -32,15 +32,18 @@ rueda, las flechas o el dedo, y al abrirlo la foto crece hasta su propia página
 <table>
 <tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/mortiz-gothic-homemaking/">Mortiz Gothic Homemaking</a></b></td><td>Catálogo web de una marca de decoración gótica para el hogar.</td></tr>
 <tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/sealy-world/">Sealy World</a></b></td><td>Sitio web del servidor de Minecraft, con tienda y perfiles.</td></tr>
-<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/sizechange/">SizeChange</a></b></td><td>Plugin para cambiar el tamaño de los jugadores, sin mods.</td></tr>
-<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/wgplayercount/">WGPlayerCount</a></b></td><td>Cuenta los jugadores que hay en cada región de WorldGuard.</td></tr>
-<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/atrcentertask/">ATRCenterTask</a></b></td><td>Centra los iconos de la barra de tareas de Windows 10.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/elixirmc/">ElixirMC</a></b></td><td>Sitio web de un servidor de Minecraft, con tienda, tops y wiki.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/recreo/">Recreo</a></b></td><td>Sala de juegos en línea para jugar con amigos, sin cuentas.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/atr-reading/">ATR Reading</a></b></td><td>Lector de PDF y EPUB para iPhone, sin cuentas ni anuncios.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/atr-flow/">ATR Flow</a></b></td><td>Tableros, notas y archivos para organizar el trabajo en equipo.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/mortiz-catalogos/">Mortiz Catálogos</a></b></td><td>La app con la que Mortiz administra las piezas de su web.</td></tr>
+<tr><td><b><a href="https://atr-webs.github.io/ATR-ANHUARRUIZ-WEB/proyecto/atr-wallet/">ATR Wallet</a></b></td><td>Presupuesto personal: cuánto tienes y en qué se va.</td></tr>
 </table>
 
 ## Cómo está hecha
 
 - **Ligera:** páginas ya construidas con [Astro](https://astro.build); la portada pesa unos 200 KB.
-- **Dibujada por código:** el logotipo se traza al abrir, y los proyectos sin fotos tienen su propio dibujo animado.
+- **Dibujada por código:** el logotipo se traza al abrir, y todo el movimiento lo hace el navegador, sin vídeos.
 - **Proporcional:** todo se mide según la ventana, así que se ve igual en cualquier resolución.
 - **Para todos:** funciona en celular y en computadora, con teclado y con las animaciones reducidas.
 
